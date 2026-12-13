@@ -1,0 +1,51 @@
+{
+    "version": "1.0.0",
+    "description": "Free, open-source manager for 3D printer farms (Bambu Lab LAN, Klipper / Moonraker). Fully offline.",
+    "homepage": "https://kuzubov.github.io/farmchestra/",
+    "license": "AGPL-3.0-only",
+    "notes": [
+        "Start Farmchestra from the Start menu: the tray program starts the server.",
+        "Then open http://localhost:8080 in a browser.",
+        "Settings and data are kept in $persist_dir (config.yaml, data)."
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/kuzubov/farmchestra/releases/download/v1.0.0/Farmchestra-1.0.0-windows-x64.zip",
+            "hash": "ffc02aeaed65d88710ad13e7ff6ba2be73866f226882c5b968b55dce874522d2",
+            "extract_dir": "Farmchestra-1.0.0-windows-x64"
+        }
+    },
+    "bin": [
+        "farmchestra.exe",
+        "farmchestra-server.exe"
+    ],
+    "shortcuts": [
+        [
+            "farmchestra.exe",
+            "Farmchestra"
+        ]
+    ],
+    "persist": [
+        "config.yaml",
+        "data",
+        "console"
+    ],
+    "pre_uninstall": [
+        "Start-Process -Wait -WindowStyle Hidden \"$dir\\farmchestra.exe\" -ArgumentList '-stop'",
+        "if ($cmd -eq 'uninstall') { Start-Process -Wait -WindowStyle Hidden \"$dir\\farmchestra.exe\" -ArgumentList '-autostart','off' }"
+    ],
+    "checkver": {
+        "github": "https://github.com/kuzubov/farmchestra"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/kuzubov/farmchestra/releases/download/v$version/Farmchestra-$version-windows-x64.zip",
+                "extract_dir": "Farmchestra-$version-windows-x64"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS.txt"
+        }
+    }
+}
