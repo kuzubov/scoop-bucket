@@ -1,11 +1,11 @@
-# Scoop bucket of kuzubov
+# Scoop bucket for Farmchestra
 
 [Scoop](https://scoop.sh) manifests for [Farmchestra](https://github.com/kuzubov/farmchestra), the free,
 open-source manager for 3D printer farms.
 
 ```powershell
-scoop bucket add kuzubov https://github.com/kuzubov/scoop-bucket
-scoop install kuzubov/farmchestra
+scoop bucket add farmchestra https://github.com/kuzubov/scoop-bucket
+scoop install farmchestra/farmchestra
 ```
 
 Start **Farmchestra** from the Start menu (the tray program starts the server), then open
