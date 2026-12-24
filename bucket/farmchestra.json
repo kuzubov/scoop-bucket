@@ -1,5 +1,5 @@
 {
-    "version": "1.0.0",
+    "version": "1.2.0",
     "description": "Free, open-source manager for 3D printer farms (Bambu Lab LAN, Klipper / Moonraker). Fully offline.",
     "homepage": "https://kuzubov.github.io/farmchestra/",
     "license": "AGPL-3.0-only",
@@ -10,9 +10,9 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kuzubov/farmchestra/releases/download/v1.0.0/Farmchestra-1.0.0-windows-x64.zip",
-            "hash": "ffc02aeaed65d88710ad13e7ff6ba2be73866f226882c5b968b55dce874522d2",
-            "extract_dir": "Farmchestra-1.0.0-windows-x64"
+            "url": "https://github.com/kuzubov/farmchestra/releases/download/v1.2.0/Farmchestra-1.2.0-windows-x64.zip",
+            "hash": "7ec1d2c99d4e1b89497add3e51f6bcc6acd389ca54ca35e05ad00dd59ab19b20",
+            "extract_dir": "Farmchestra-1.2.0-windows-x64"
         }
     },
     "bin": [
